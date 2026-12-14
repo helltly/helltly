@@ -1,16 +1,32 @@
-## Hi there 👋
 
-<!--
-**helltly/helltly** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">helltly</h1>
 
-Here are some ideas to get you started:
+<p align="center">
+    Software Developer · Brazil
+    <br>
+    4 years of experience in development.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### About me
+
+Independent developer focused on automation,
+Discord applications and custom experiences.
+
+Clean code. Minimal design. Continuous improvement.
+
+### Technologies
+
+`JavaScript` `Node.js` `Discord.js` `HTML` `CSS` `Git`
+
+### Projects
+
+- **blame** — Custom Discord bot.
+- **blame-midnight** — Minimalist monochrome Discord theme.
+
+---
+
+<p align="center">
+    <sub>designed & developed by helltly.</sub>
+</p>
