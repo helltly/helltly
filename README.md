@@ -1,61 +1,64 @@
 
-<h1 align="center">helltly.</h1>
+<div align="center">
 
-<p align="center">
-    Software Developer · Brazil
-    <br>
-    4 years of experience in development.
-</p>
+# helltly.
 
-<p align="center">
-    simplicity. functionality. consistency.
-</p>
+**developer · 4 years of experience**
 
----
+minimalism. development. customization.
 
-### About me
+![JavaScript](https://img.shields.io/badge/JavaScript-171717?style=for-the-badge&logo=javascript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-171717?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Discord.js](https://img.shields.io/badge/Discord.js-171717?style=for-the-badge&logo=discord&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-171717?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-171717?style=for-the-badge&logo=css&logoColor=white)
+![Git](https://img.shields.io/badge/Git-171717?style=for-the-badge&logo=git&logoColor=white)
 
-Independent developer focused on automation,
-Discord applications and custom software solutions.
-
-Building functional, reliable and minimalist digital experiences.
-
-Clean code. Minimal design. Continuous improvement.
-
-### Technologies
-
-![JavaScript](https://img.shields.io/badge/JavaScript-121214?style=flat-square&logo=javascript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-121214?style=flat-square&logo=node.js&logoColor=white)
-![Discord.js](https://img.shields.io/badge/Discord.js-121214?style=flat-square&logo=discord&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML-121214?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-121214?style=flat-square&logo=css&logoColor=white)
-![Git](https://img.shields.io/badge/Git-121214?style=flat-square&logo=git&logoColor=white)
-
-### Selected projects
-
-#### [tly.](https://github.com/helltly/tly-bot)
-
-A minimalist Discord bot focused on automation,
-moderation and community management.
-
-[Project overview](https://github.com/helltly/tly-bot) · [Showcase](https://github.com/helltly/tly-bot/tree/main/preview)
-
-#### [blame-midnight](https://github.com/helltly/blame-midnight)
-
-A minimalist monochrome Discord theme,
-designed for a clean and consistent visual experience.
-
-[Project overview](https://github.com/helltly/blame-midnight)
-
-### Availability
-
-Available for freelance projects, custom Discord applications
-and automation solutions.
-
-Open to new opportunities and collaborations.
+</div>
 
 ---
 
-<p align="center">
-    <sub>designed & developed by helltly.</sub>
-</p>
+## About
+
+Developer focused on automation, Discord applications, interface customization and minimalist digital experiences.
+
+Building projects with functionality, simplicity and visual consistency in mind.
+
+## Selected projects
+
+| Project | Description |
+| :--- | :--- |
+| [tly-bot](https://github.com/helltly/tly-bot) | Multifunctional Discord bot |
+| [blame-midnight](https://github.com/helltly/blame-midnight) | Minimalist monochrome Discord theme |
+| [midnight-windows](https://github.com/helltly/midnight-windows) | Customized Windows 11 experience |
+| [midnight-chrome](https://github.com/helltly/midnight-chrome) | Monochrome Chrome theme and Bonjourr preset |
+
+## The midnight collection
+
+A collection of customizations built around a consistent monochrome identity.
+
+- Discord
+- Windows
+- Chrome
+- Developer workspace
+
+## Development environment
+
+- Windows 11
+- Visual Studio Code
+- Customized PowerShell profile
+- Minimalist monochrome workspace
+
+---
+
+<div align="center">
+
+<pre>
+ /\_/\
+( o.o )
+ > ^ <
+</pre>
+
+**less noise. more focus.**
+
+</div>
